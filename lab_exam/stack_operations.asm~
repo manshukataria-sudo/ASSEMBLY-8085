@@ -1,0 +1,17 @@
+
+;<Program title>
+
+jmp start
+
+;data
+
+
+;code
+start: lxi sp, 03e7h
+lxi b, 1234h
+
+push b
+
+pop d
+
+hlt

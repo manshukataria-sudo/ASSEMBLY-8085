@@ -1,0 +1,13 @@
+
+;<Program title>
+
+jmp start
+
+;data
+
+
+;code
+start: lxi H, 1000
+
+
+hlt
